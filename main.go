@@ -1,4 +1,4 @@
-package main
+<hlyt675@gmail.com>package main
 
 import (
 	"embed"
